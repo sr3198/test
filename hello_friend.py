@@ -1,2 +1,2 @@
 
-print("mY liTtlE sOdA pOp")
+print("hello world")
